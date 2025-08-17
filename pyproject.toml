@@ -1,0 +1,23 @@
+[project]
+name = "against-the-spread"
+version = "0.1.0"
+description = "A FastAPI backend service for sports betting analytics"
+requires-python = ">=3.8"
+dependencies = [
+    "fastapi>=0.116.1",
+    "pydantic>=2.10.6",
+    "uvicorn[standard]>=0.33.0",
+    "python-jose[cryptography]>=3.3.0",
+    "python-multipart>=0.0.6",
+    "supabase>=2.0.0",
+    "pyjwt>=2.8.0",
+    "pydantic-settings>=2.8.1",
+    "email-validator>=2.2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
